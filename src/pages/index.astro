@@ -1,0 +1,67 @@
+---
+import "../styles/global.css";
+import profile from "../data/profile.json";
+
+const description = "モバイルアプリエンジニアのポートフォリオ";
+---
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{profile.name} | Portfolio</title>
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <p class="eyebrow">{profile.title}</p>
+        <h1>{profile.name}</h1>
+        <p class="lead">
+          {profile.lead.map((line) => <span class="line">{line}</span>)}
+        </p>
+        {profile.links.length > 0 && (
+          <nav class="links" aria-label="外部リンク">
+            {profile.links.map((link) => <a href={link.url} rel="me noopener">{link.label}</a>)}
+          </nav>
+        )}
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section aria-labelledby="career">
+        <h2 id="career">経歴</h2>
+        <ol class="timeline">
+          {profile.career.map((item) => (
+            <li>
+              <p class="when">{item.when}</p>
+              <div>
+                <h3>{item.title}</h3>
+                <p>{item.body}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section aria-labelledby="skills">
+        <h2 id="skills">スキル</h2>
+        <div class="skills">
+          {profile.skills.map((group) => (
+            <div>
+              <h3>{group.group}</h3>
+              <ul class="tags">
+                {group.items.map((skill) => <li>{skill}</li>)}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <p>&copy; {profile.name}</p>
+    </footer>
+  </body>
+</html>
