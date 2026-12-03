@@ -1,11 +1,14 @@
 {
-  "name": "T.K.",
+  "name": "柄澤 匠",
+  "nameEn": "Takumi Karasawa",
   "title": "Mobile App Engineer",
   "lead": [
     "数百万ユーザーが使うモバイルアプリの開発・運用に携わるエンジニアです。",
-    "アプリからクラウドインフラまで、プロダクトを長く安定して届けることを大切にしています。"
+    "大学院ではモバイル・ユビキタスコンピューティングの研究室で、人の感情や行動をセンサから推定する研究をしていました。"
   ],
-  "links": [],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/KarasawaTakumi0621" }
+  ],
   "career": [
     {
       "when": "2025 –",
@@ -13,31 +16,58 @@
       "body": "東証プライム市場上場の大手インターネット企業で、数百万ユーザーが利用するモバイルアプリケーションの開発・運用に携わっています。"
     },
     {
-      "when": "大学院",
-      "title": "慶應義塾大学大学院 政策・メディア研究科 修了",
-      "body": "人の感情を推定するAIの研究と、研究用モバイルアプリの開発に取り組みました。"
+      "when": "2023 – 2025",
+      "title": "慶應義塾大学大学院 政策・メディア研究科 修士課程",
+      "body": "中澤・大越研究室に所属。モバイルアイトラッカーを使い、見ている対象ごとの感情を推定する研究に取り組みました。"
     },
     {
-      "when": "学部",
-      "title": "慶應義塾大学 環境情報学部 卒業",
-      "body": "在学中からベンチャー企業でアプリ開発に携わり、実務経験を積みました。"
+      "when": "2019 – 2023",
+      "title": "慶應義塾大学 環境情報学部",
+      "body": "中澤・大越研究室でスマートフォンのセンサを使った行動推定を研究。在学中からベンチャー企業でアプリ開発に携わりました。"
+    }
+  ],
+  "awards": [
+    {
+      "year": "2023",
+      "title": "IEEE IoT 2023 Best Poster Runner-up Award",
+      "work": "EmoGO: Emotion Estimation on Gazed Object by Using Mobile Eye-Tracker"
+    },
+    {
+      "year": "2022",
+      "title": "情報処理学会 第74回 ユビキタスコンピューティングシステム研究会 学生奨励賞",
+      "work": "加速度及びジャイロスコープセンサデータを用いたスマートフォンアプリケーションの推定"
+    }
+  ],
+  "publications": [
+    {
+      "year": "2023",
+      "authors": "Takumi Karasawa, Satoki Hamanaka, Taiga Kume, Wataru Sasaki, Jin Nakazawa, Tadashi Okoshi",
+      "title": "EmoGO: Emotion Estimation on Gazed Object by Using Mobile Eye-Tracker",
+      "venue": "The 13th International Conference on the Internet of Things (IoT 2023)",
+      "url": "https://doi.org/10.1145/3627050.3630729"
+    },
+    {
+      "year": "2023",
+      "authors": "田中未来, 後藤大介, 柄澤匠, 黄文浩, 佐々木航, 柘植晃, 大越匡, 中澤仁",
+      "title": "CO2センサを用いたバス内置き去り検知",
+      "venue": "情報処理学会 ヒューマンコンピュータインタラクション研究会（HCI-205）"
+    },
+    {
+      "year": "2023",
+      "authors": "浜口翔伍, 柄澤匠, 浜中智己, 佐々木航, 中澤仁, 大越匡",
+      "title": "Stable Diffusionを用いた休憩促進システムの提案",
+      "venue": "情報処理学会 IoT行動変容学研究グループ 第6回研究会（BTI6）"
+    },
+    {
+      "year": "2022",
+      "authors": "柄澤匠, 浜中智己, 佐々木航, 大越匡, 中澤仁",
+      "title": "加速度及びジャイロスコープセンサデータを用いたスマートフォンアプリケーションの推定",
+      "venue": "情報処理学会 第74回 ユビキタスコンピューティングシステム研究会"
     }
   ],
   "skills": [
-    {
-      "group": "モバイル",
-      "items": [
-        "Flutter",
-        "iOS",
-        "Android"
-      ]
-    },
-    {
-      "group": "クラウド・インフラ",
-      "items": [
-        "AWS",
-        "Terraform"
-      ]
-    }
+    { "group": "モバイル", "items": ["Flutter", "iOS", "Android"] },
+    { "group": "クラウド・インフラ", "items": ["AWS", "Terraform"] },
+    { "group": "研究", "items": ["感情推定", "センサデータ解析", "アイトラッキング"] }
   ]
 }
