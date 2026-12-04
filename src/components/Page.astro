@@ -1,0 +1,163 @@
+---
+import "../styles/global.css";
+
+const { t } = Astro.props;
+const description = `${t.role} ${t.name} — ${t.tagline}`;
+---
+<!doctype html>
+<html lang={t.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.name} | {t.role}</title>
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:title" content={`${t.name} | ${t.role}`} />
+    <meta property="og:description" content={t.tagline} />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/images/favicon.png" type="image/png" />
+    <link rel="alternate" hreflang="ja" href="https://karasawatakumi0621.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://karasawatakumi0621.github.io/en/" />
+  </head>
+  <body>
+    <div class="topbar wrap">
+      <a class="lang" href={t.switchHref} hreflang={t.lang === "ja" ? "en" : "ja"}>{t.switchLabel}</a>
+    </div>
+
+    <header class="hero">
+      <div class="wrap">
+        <img class="avatar" src="/images/avatar.jpg" alt="" width="72" height="72" />
+        <p class="eyebrow">{t.role}</p>
+        <h1>{t.name}<span class="en">{t.nameSub}</span></h1>
+        <p class="tagline">{t.tagline}</p>
+        <p class="lead">{t.lead}</p>
+        <nav class="links" aria-label="Links">
+          {t.links.map((link) => <a href={link.url} rel="me noopener">{link.label}</a>)}
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section aria-labelledby="highlights">
+        <h2 id="highlights" class="visually-hidden">{t.sections.highlights}</h2>
+        <ul class="highlights">
+          {t.highlights.map((h) => (
+            <li>
+              <span class="value">{h.value}</span>
+              <span class="label">{h.label}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="works">
+        <h2 id="works">{t.sections.works}</h2>
+        <div class="works">
+          {t.works.map((w) => (
+            <article class="work">
+              {w.image && (
+                <div class="work-image">
+                  <img src={w.image} alt={w.imageAlt} loading="lazy" />
+                </div>
+              )}
+              <div class="work-body">
+                <p class="kind">{w.kind}</p>
+                <h3>{w.url ? <a href={w.url} rel="noopener">{w.title}</a> : w.title}</h3>
+                <p>{w.body}</p>
+                <ul class="tags">
+                  {w.tags.map((tag) => <li>{tag}</li>)}
+                </ul>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section aria-labelledby="experience">
+        <h2 id="experience">{t.sections.experience}</h2>
+        <ol class="timeline">
+          {t.experience.map((item) => (
+            <li>
+              <p class="when">{item.when}</p>
+              <div>
+                <h3>{item.title}</h3>
+                {item.org && <p class="org">{item.org}</p>}
+                <p>{item.body}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section aria-labelledby="education">
+        <h2 id="education">{t.sections.education}</h2>
+        <ol class="timeline">
+          {t.education.map((item) => (
+            <li>
+              <p class="when">{item.when}</p>
+              <div>
+                <h3>{item.title}</h3>
+                {item.org && <p class="org">{item.org}</p>}
+                <p>{item.body}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section aria-labelledby="awards">
+        <h2 id="awards">{t.sections.awards}</h2>
+        <ul class="list">
+          {t.awards.map((a) => (
+            <li>
+              <p class="when">{a.when}</p>
+              <div>
+                <h3>{a.title}</h3>
+                <p>{a.body}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="publications">
+        <h2 id="publications">{t.sections.publications}</h2>
+        <ul class="list">
+          {t.publications.map((p) => (
+            <li>
+              <p class="when">{p.when}</p>
+              <div>
+                <h3>{p.url ? <a href={p.url} rel="noopener">{p.title}</a> : p.title}</h3>
+                <p>{p.authors}</p>
+                <p class="venue">{p.venue}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="skills">
+        <h2 id="skills">{t.sections.skills}</h2>
+        <div class="skills">
+          {t.skills.map((group) => (
+            <div>
+              <h3>{group.group}</h3>
+              <ul class="tags">
+                {group.items.map((skill) => <li>{skill}</li>)}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section aria-labelledby="hobbies">
+        <h2 id="hobbies">{t.sections.hobbies}</h2>
+        <p class="hobbies">{t.hobbies}</p>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <p>&copy; Takumi Karasawa · {t.updated}</p>
+    </footer>
+  </body>
+</html>

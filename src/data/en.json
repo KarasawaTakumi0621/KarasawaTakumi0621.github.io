@@ -1,0 +1,204 @@
+{
+  "lang": "en",
+  "switchLabel": "日本語",
+  "switchHref": "/",
+  "name": "Takumi Karasawa",
+  "nameSub": "柄澤 匠",
+  "role": "Mobile App Engineer",
+  "tagline": "Understanding people through sensors and AI, and building apps that reach millions.",
+  "lead": "I develop and operate mobile apps at a major internet company. At Keio University I researched mobile sensing and emotion estimation, and since my student days I have built iOS, Android and web products and led development teams.",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/KarasawaTakumi0621"
+    },
+    {
+      "label": "X (Twitter)",
+      "url": "https://x.com/tkprogram"
+    }
+  ],
+  "sections": {
+    "highlights": "Highlights",
+    "works": "Works",
+    "experience": "Experience",
+    "education": "Education",
+    "awards": "Awards",
+    "publications": "Publications",
+    "skills": "Skills",
+    "hobbies": "Hobbies"
+  },
+  "highlights": [
+    {
+      "value": "Millions",
+      "label": "of users on the mobile apps I build and run"
+    },
+    {
+      "value": "Runner-up",
+      "label": "IEEE IoT 2023 Best Poster Award"
+    },
+    {
+      "value": "3 apps",
+      "label": "shipped to the App Store as a student"
+    }
+  ],
+  "works": [
+    {
+      "title": "EmoGO",
+      "kind": "Research / 2023",
+      "image": "/images/emogo.jpg",
+      "imageAlt": "System diagram: estimating emotion for each gazed object from eye-tracking data and the field-of-view image",
+      "body": "A system that estimates the user's emotion toward each object they look at, using gaze and pupil data from a mobile eye-tracker together with the field-of-view image. Best Poster Runner-up at IEEE IoT 2023.",
+      "url": "https://doi.org/10.1145/3627050.3630729",
+      "tags": [
+        "Eye Tracking",
+        "Emotion Estimation",
+        "Python"
+      ]
+    },
+    {
+      "title": "Placy",
+      "kind": "iOS app / Student work",
+      "image": "/images/placy.jpg",
+      "imageAlt": "Placy App Store image: a map app for finding places through music",
+      "body": "A map app for discovering places through music. Built from scratch, from requirements to release, with RxSwift, Realm and Clean Architecture for maintainability, in a team of 5–8 engineers on GitHub. (No longer available.)",
+      "tags": [
+        "Swift",
+        "RxSwift",
+        "Realm",
+        "Clean Architecture"
+      ]
+    },
+    {
+      "title": "Android plugin for AWARE Framework",
+      "kind": "OSS / Undergraduate research",
+      "body": "A Kotlin plugin that collects smartphone app-usage history in the background and uploads it to a server. Used in a one-month data collection study with about 50 participants.",
+      "url": "https://github.com/KarasawaTakumi0621/awareappusageplugin",
+      "tags": [
+        "Kotlin",
+        "Android",
+        "Mobile Sensing"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "when": "2025 –",
+      "title": "Mobile App Engineer",
+      "org": "A major internet company listed on the Tokyo Stock Exchange Prime Market",
+      "body": "Developing and operating mobile applications used by millions of users."
+    },
+    {
+      "when": "Student",
+      "title": "Frontend Engineer / Developer Manager / Product Manager",
+      "org": "ispec Inc.",
+      "body": "Shipped three iOS apps, one of them built from scratch. Also built a map app with Ionic and Angular, a static site with Hugo and AWS Amplify, and a business support system with kintone, AWS Lambda and Python. Managed tasks and progress on two projects, and handled requirements, estimates and specifications for an e-commerce product."
+    },
+    {
+      "when": "Contract",
+      "title": "Cloud Infrastructure Engineer (contract)",
+      "org": "",
+      "body": "Experienced building and operating infrastructure with AWS and Terraform."
+    },
+    {
+      "when": "Graduate",
+      "title": "Server Administrator (part-time)",
+      "org": "Keio University",
+      "body": "Maintained servers for graduate students, including building VPS environments on VMware."
+    }
+  ],
+  "education": [
+    {
+      "when": "2023 – 2025",
+      "title": "M.A. in Media and Governance, Keio University",
+      "org": "Cyber Informatics Program / Nakazawa & Okoshi Lab",
+      "body": "In a Beyond 5G research project of NICT, worked on simulating ideal future cities and on emotion estimation based on eye tracking."
+    },
+    {
+      "when": "2019 – 2023",
+      "title": "Faculty of Environment and Information Studies, Keio University",
+      "org": "Nakazawa & Okoshi Lab (from 2nd year)",
+      "body": "Researched mobile sensing and machine learning under the theme of computing for emotion and behavior."
+    }
+  ],
+  "awards": [
+    {
+      "when": "2023",
+      "title": "IEEE IoT 2023 Best Poster Runner-up Award",
+      "body": "EmoGO: Emotion Estimation on Gazed Object by Using Mobile Eye-Tracker"
+    },
+    {
+      "when": "2022",
+      "title": "Student Encouragement Award, 74th IPSJ SIG on Ubiquitous Computing Systems",
+      "body": "Estimating smartphone applications in use from accelerometer and gyroscope data"
+    }
+  ],
+  "publications": [
+    {
+      "when": "2023",
+      "title": "EmoGO: Emotion Estimation on Gazed Object by Using Mobile Eye-Tracker",
+      "authors": "Takumi Karasawa, Satoki Hamanaka, Taiga Kume, Wataru Sasaki, Jin Nakazawa, Tadashi Okoshi",
+      "venue": "The 13th International Conference on the Internet of Things (IoT 2023)",
+      "url": "https://doi.org/10.1145/3627050.3630729"
+    },
+    {
+      "when": "2023",
+      "title": "Detecting children left behind in buses using CO2 sensors (in Japanese)",
+      "authors": "Miku Tanaka, Daisuke Goto, Takumi Karasawa, Wenhao Huang, Wataru Sasaki, Akira Tsuge, Tadashi Okoshi, Jin Nakazawa",
+      "venue": "IPSJ SIG Human-Computer Interaction (HCI-205)"
+    },
+    {
+      "when": "2023",
+      "title": "A break-promoting system using Stable Diffusion (in Japanese)",
+      "authors": "Shogo Hamaguchi, Takumi Karasawa, Satoki Hamanaka, Wataru Sasaki, Jin Nakazawa, Tadashi Okoshi",
+      "venue": "IPSJ Behavior Transformation by IoT (BTI6)"
+    },
+    {
+      "when": "2022",
+      "title": "Estimating smartphone applications in use from accelerometer and gyroscope data (in Japanese)",
+      "authors": "Takumi Karasawa, Satoki Hamanaka, Wataru Sasaki, Tadashi Okoshi, Jin Nakazawa",
+      "venue": "74th IPSJ SIG on Ubiquitous Computing Systems"
+    }
+  ],
+  "skills": [
+    {
+      "group": "Mobile",
+      "items": [
+        "Swift",
+        "Kotlin",
+        "Flutter",
+        "iOS",
+        "Android"
+      ]
+    },
+    {
+      "group": "Web",
+      "items": [
+        "React",
+        "Angular",
+        "Ionic",
+        "Hugo",
+        "HTML / CSS / JS"
+      ]
+    },
+    {
+      "group": "Infra & Backend",
+      "items": [
+        "AWS",
+        "Terraform",
+        "Go",
+        "Python"
+      ]
+    },
+    {
+      "group": "Research",
+      "items": [
+        "Emotion Estimation",
+        "Mobile Sensing",
+        "Machine Learning",
+        "Eye Tracking"
+      ]
+    }
+  ],
+  "hobbies": "Hiking, coffee, games (Super Smash Bros., FPS)",
+  "updated": "Last updated: December 2026"
+}

@@ -1,0 +1,204 @@
+{
+  "lang": "ja",
+  "switchLabel": "English",
+  "switchHref": "/en/",
+  "name": "柄澤 匠",
+  "nameSub": "Takumi Karasawa",
+  "role": "Mobile App Engineer",
+  "tagline": "センサとAIで人を理解し、数百万人に届くアプリをつくる。",
+  "lead": "大手インターネット企業でモバイルアプリの開発・運用に携わるエンジニアです。大学・大学院ではモバイルセンシングと感情推定を研究し、学生時代からiOS・Android・Webの開発やマネジメントを経験してきました。",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/KarasawaTakumi0621"
+    },
+    {
+      "label": "X (Twitter)",
+      "url": "https://x.com/tkprogram"
+    }
+  ],
+  "sections": {
+    "highlights": "ハイライト",
+    "works": "つくったもの",
+    "experience": "職歴",
+    "education": "学歴",
+    "awards": "受賞",
+    "publications": "研究発表",
+    "skills": "スキル",
+    "hobbies": "趣味"
+  },
+  "highlights": [
+    {
+      "value": "数百万",
+      "label": "ユーザー規模のモバイルアプリを開発・運用"
+    },
+    {
+      "value": "Runner-up",
+      "label": "IEEE IoT 2023 Best Poster Award"
+    },
+    {
+      "value": "3本",
+      "label": "学生時代にリリースしたiOSアプリ"
+    }
+  ],
+  "works": [
+    {
+      "title": "EmoGO",
+      "kind": "研究 / 2023",
+      "image": "/images/emogo.jpg",
+      "imageAlt": "アイトラッキングデータと視界画像から、見ている物体ごとの感情を推定するシステム構成図",
+      "body": "モバイルアイトラッカーの視線・瞳孔データと視界画像から、ユーザーが見ている物体ごとの感情を推定するシステム。IEEE IoT 2023 で Best Poster Runner-up を受賞。",
+      "url": "https://doi.org/10.1145/3627050.3630729",
+      "tags": [
+        "Eye Tracking",
+        "Emotion Estimation",
+        "Python"
+      ]
+    },
+    {
+      "title": "Placy",
+      "kind": "iOSアプリ / 学生時代",
+      "image": "/images/placy.jpg",
+      "imageAlt": "Placy のアプリストア画像。「音楽で場所を探せる地図アプリ」",
+      "body": "音楽で場所を探せる地図アプリ。要件定義からスクラッチで開発し、RxSwift・Realm・Clean Architecture で保守しやすい構成にした。5〜8人のチームでGitHubを使って開発（現在は配信終了）。",
+      "tags": [
+        "Swift",
+        "RxSwift",
+        "Realm",
+        "Clean Architecture"
+      ]
+    },
+    {
+      "title": "AWARE Framework 用 Android プラグイン",
+      "kind": "OSS / 学部研究",
+      "body": "スマートフォンのアプリ利用履歴をバックグラウンドで収集してサーバへ送るプラグインを Kotlin で開発。約50人の端末で1か月のデータ収集実験に使った。",
+      "url": "https://github.com/KarasawaTakumi0621/awareappusageplugin",
+      "tags": [
+        "Kotlin",
+        "Android",
+        "Mobile Sensing"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "when": "2025 –",
+      "title": "モバイルアプリエンジニア",
+      "org": "東証プライム市場上場の大手インターネット企業",
+      "body": "数百万ユーザーが利用するモバイルアプリケーションの開発・運用に携わっています。"
+    },
+    {
+      "when": "学生時代",
+      "title": "フロントエンドエンジニア / デベロッパーマネージャー / プロダクトマネージャー",
+      "org": "株式会社ispec",
+      "body": "iOSアプリを3本リリース（うち1本は要件定義からスクラッチ開発）。Ionic・Angular による地図アプリ、Hugo と AWS Amplify による静的サイト、kintone・AWS Lambda・Python による業務支援システムも開発。2つのプロジェクトでタスク分解・進捗管理を、EC系プロダクトでは要件ヒアリングから見積・仕様書作成までを担当しました。"
+    },
+    {
+      "when": "業務委託",
+      "title": "クラウドインフラエンジニア（業務委託）",
+      "org": "",
+      "body": "AWS と Terraform を使ったインフラの構築・運用を経験しました。"
+    },
+    {
+      "when": "大学院",
+      "title": "サーバ運用（アルバイト）",
+      "org": "慶應義塾大学",
+      "body": "大学院生向けサーバの保守・管理。VMware を使った VPS の構築などを担当しました。"
+    }
+  ],
+  "education": [
+    {
+      "when": "2023 – 2025",
+      "title": "慶應義塾大学大学院 政策・メディア研究科 修士課程",
+      "org": "サイバーインフォマティクスコース / 中澤・大越研究室",
+      "body": "情報通信研究機構（NICT）の Beyond 5G 研究プロジェクトで、理想的な未来都市のシミュレーションと、アイトラッキングに基づく感情推定を研究しました。"
+    },
+    {
+      "when": "2019 – 2023",
+      "title": "慶應義塾大学 環境情報学部",
+      "org": "中澤・大越研究室（2年次から所属）",
+      "body": "「感情と行動のコンピューティング」をテーマに、モバイルセンシングと機械学習を研究しました。"
+    }
+  ],
+  "awards": [
+    {
+      "when": "2023",
+      "title": "IEEE IoT 2023 Best Poster Runner-up Award",
+      "body": "EmoGO: Emotion Estimation on Gazed Object by Using Mobile Eye-Tracker"
+    },
+    {
+      "when": "2022",
+      "title": "情報処理学会 第74回 ユビキタスコンピューティングシステム研究会 学生奨励賞",
+      "body": "加速度及びジャイロスコープセンサデータを用いたスマートフォンアプリケーションの推定"
+    }
+  ],
+  "publications": [
+    {
+      "when": "2023",
+      "title": "EmoGO: Emotion Estimation on Gazed Object by Using Mobile Eye-Tracker",
+      "authors": "Takumi Karasawa, Satoki Hamanaka, Taiga Kume, Wataru Sasaki, Jin Nakazawa, Tadashi Okoshi",
+      "venue": "The 13th International Conference on the Internet of Things (IoT 2023)",
+      "url": "https://doi.org/10.1145/3627050.3630729"
+    },
+    {
+      "when": "2023",
+      "title": "CO2センサを用いたバス内置き去り検知",
+      "authors": "田中未来, 後藤大介, 柄澤匠, 黄文浩, 佐々木航, 柘植晃, 大越匡, 中澤仁",
+      "venue": "情報処理学会 ヒューマンコンピュータインタラクション研究会（HCI-205）"
+    },
+    {
+      "when": "2023",
+      "title": "Stable Diffusionを用いた休憩促進システムの提案",
+      "authors": "浜口翔伍, 柄澤匠, 浜中智己, 佐々木航, 中澤仁, 大越匡",
+      "venue": "情報処理学会 IoT行動変容学研究グループ 第6回研究会（BTI6）"
+    },
+    {
+      "when": "2022",
+      "title": "加速度及びジャイロスコープセンサデータを用いたスマートフォンアプリケーションの推定",
+      "authors": "柄澤匠, 浜中智己, 佐々木航, 大越匡, 中澤仁",
+      "venue": "情報処理学会 第74回 ユビキタスコンピューティングシステム研究会"
+    }
+  ],
+  "skills": [
+    {
+      "group": "モバイル",
+      "items": [
+        "Swift",
+        "Kotlin",
+        "Flutter",
+        "iOS",
+        "Android"
+      ]
+    },
+    {
+      "group": "Web",
+      "items": [
+        "React",
+        "Angular",
+        "Ionic",
+        "Hugo",
+        "HTML / CSS / JS"
+      ]
+    },
+    {
+      "group": "インフラ・バックエンド",
+      "items": [
+        "AWS",
+        "Terraform",
+        "Go",
+        "Python"
+      ]
+    },
+    {
+      "group": "研究",
+      "items": [
+        "感情推定",
+        "モバイルセンシング",
+        "機械学習",
+        "アイトラッキング"
+      ]
+    }
+  ],
+  "hobbies": "登山、コーヒー、ゲーム（スマブラ、FPS）",
+  "updated": "最終更新 2026年12月"
+}
