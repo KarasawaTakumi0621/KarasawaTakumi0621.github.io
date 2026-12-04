@@ -123,7 +123,10 @@ const menu = Object.entries(t.sections);
               <li>
                 <p class="when">{a.when}</p>
                 <div>
-                  <h3>{a.title}</h3>
+                  <h3 class="item">
+                    {a.icon && <img src={a.icon} alt="" width="16" height="16" />}
+                    {a.title}
+                  </h3>
                   <p>{a.body}</p>
                 </div>
               </li>

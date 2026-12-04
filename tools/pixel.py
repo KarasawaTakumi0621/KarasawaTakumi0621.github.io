@@ -200,6 +200,45 @@ ITEM_PHONE = sprite([
     "................",
 ])
 
+# 受賞のアイコン
+TROPHY = sprite([
+    "................",
+    "..kkkkkkkkkkkk..",
+    ".kkyyyyyyyyyykk.",
+    "kykywyyyyyyykyk.",
+    "kyk.kwyyyyyk.yk.",
+    "kyk.kwyyyyyk.yk.",
+    ".kykkwyyyyykkyk.",
+    "..kkkyyyyyyykk..",
+    "....kkyyyyykk...",
+    "......kyyk......",
+    "......kyyk......",
+    ".....kyyyyk.....",
+    "....kbbbbbbk....",
+    "....kbyyyybk....",
+    "....kkkkkkkk....",
+    "................",
+])
+
+MEDAL = sprite([
+    "................",
+    "...kkk....kkk...",
+    "...krnk..knrk...",
+    "....krnkknrk....",
+    ".....krnnrk.....",
+    "......kkkk......",
+    ".....kyyyyk.....",
+    "....kyywwyyk....",
+    "...kyywyyyyyk...",
+    "...kyyyyyyyyk...",
+    "...kyyyyyyyyk...",
+    "....kyyyyyyk....",
+    ".....kyyyyk.....",
+    "......kkkk......",
+    "................",
+    "................",
+])
+
 
 def grass_tile(rng):
     im = Image.new("RGBA", (16, 16), PALETTE["g"] + (255,))
@@ -250,4 +289,6 @@ if __name__ == "__main__":
     save(ITEM_EYE, "item-eye.png", 1)
     save(ITEM_MAP, "item-map.png", 1)
     save(ITEM_PHONE, "item-phone.png", 1)
+    save(TROPHY, "award-trophy.png", 1)
+    save(MEDAL, "award-medal.png", 1)
     print("written to", os.path.abspath(OUT))

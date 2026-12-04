@@ -20,7 +20,7 @@
     "works": "つくったもの",
     "experience": "職歴",
     "education": "学歴",
-    "awards": "受賞",
+    "awards": "しょうごう（受賞）",
     "publications": "研究発表",
     "skills": "スキル"
   },
@@ -110,12 +110,14 @@
     {
       "when": "2023",
       "title": "IEEE IoT 2023 Best Poster Runner-up Award",
-      "body": "EmoGO: Emotion Estimation on Gazed Object by Using Mobile Eye-Tracker"
+      "body": "EmoGO: Emotion Estimation on Gazed Object by Using Mobile Eye-Tracker",
+      "icon": "/images/pixel/award-trophy.png"
     },
     {
       "when": "2022",
       "title": "情報処理学会 第74回 ユビキタスコンピューティングシステム研究会 学生奨励賞",
-      "body": "加速度及びジャイロスコープセンサデータを用いたスマートフォンアプリケーションの推定"
+      "body": "加速度及びジャイロスコープセンサデータを用いたスマートフォンアプリケーションの推定",
+      "icon": "/images/pixel/award-medal.png"
     }
   ],
   "publications": [

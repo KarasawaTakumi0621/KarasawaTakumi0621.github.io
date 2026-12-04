@@ -20,7 +20,7 @@
     "works": "Works",
     "experience": "Experience",
     "education": "Education",
-    "awards": "Awards",
+    "awards": "Titles (Awards)",
     "publications": "Publications",
     "skills": "Skills"
   },
@@ -110,12 +110,14 @@
     {
       "when": "2023",
       "title": "IEEE IoT 2023 Best Poster Runner-up Award",
-      "body": "EmoGO: Emotion Estimation on Gazed Object by Using Mobile Eye-Tracker"
+      "body": "EmoGO: Emotion Estimation on Gazed Object by Using Mobile Eye-Tracker",
+      "icon": "/images/pixel/award-trophy.png"
     },
     {
       "when": "2022",
       "title": "Student Encouragement Award, 74th IPSJ SIG on Ubiquitous Computing Systems",
-      "body": "Estimating smartphone applications in use from accelerometer and gyroscope data"
+      "body": "Estimating smartphone applications in use from accelerometer and gyroscope data",
+      "icon": "/images/pixel/award-medal.png"
     }
   ],
   "publications": [
