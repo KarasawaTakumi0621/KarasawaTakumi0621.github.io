@@ -153,9 +153,8 @@
       "level": 3,
       "note": "Used extensively; can lead work on my own",
       "items": [
-        "Swift",
-        "Git",
-        "Python"
+        "Flutter",
+        "Swift"
       ]
     },
     {
@@ -163,8 +162,8 @@
       "level": 2,
       "note": "Used in production work",
       "items": [
+        "Python",
         "Kotlin",
-        "Flutter",
         "AWS",
         "Terraform",
         "Hugo",

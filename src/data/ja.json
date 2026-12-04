@@ -153,9 +153,8 @@
       "level": 3,
       "note": "使い込んでいて、ひとりで進められる",
       "items": [
-        "Swift",
-        "Git",
-        "Python"
+        "Flutter",
+        "Swift"
       ]
     },
     {
@@ -163,8 +162,8 @@
       "level": 2,
       "note": "実務で使ってきた",
       "items": [
+        "Python",
         "Kotlin",
-        "Flutter",
         "AWS",
         "Terraform",
         "Hugo",
