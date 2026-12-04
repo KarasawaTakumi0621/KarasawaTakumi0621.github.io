@@ -4,7 +4,6 @@
   "switchHref": "/",
   "name": "Takumi Karasawa",
   "nameSub": "柄澤 匠",
-  "role": "Mobile App Engineer",
   "tagline": "Understanding people through sensors and AI, and building apps that reach millions.",
   "lead": "I develop and operate mobile apps at a major internet company. At Keio University I researched mobile sensing and emotion estimation, and since my student days I have built iOS, Android and web products and led development teams.",
   "links": [
@@ -18,29 +17,13 @@
     }
   ],
   "sections": {
-    "highlights": "Highlights",
     "works": "Works",
     "experience": "Experience",
     "education": "Education",
     "awards": "Awards",
     "publications": "Publications",
-    "skills": "Skills",
-    "hobbies": "Hobbies"
+    "skills": "Skills"
   },
-  "highlights": [
-    {
-      "value": "Millions",
-      "label": "of users on the mobile apps I build and run"
-    },
-    {
-      "value": "Runner-up",
-      "label": "IEEE IoT 2023 Best Poster Award"
-    },
-    {
-      "value": "3 apps",
-      "label": "shipped to the App Store as a student"
-    }
-  ],
   "works": [
     {
       "title": "EmoGO",
@@ -199,6 +182,38 @@
       ]
     }
   ],
-  "hobbies": "Hiking, coffee, games (Super Smash Bros., FPS)",
-  "updated": "Last updated: December 2026"
+  "updated": "Last updated: December 2026",
+  "status": [
+    [
+      "Name",
+      "Takumi Karasawa"
+    ],
+    [
+      "Class",
+      "Mobile App Engineer"
+    ],
+    [
+      "Research",
+      "Emotion estimation, mobile sensing"
+    ],
+    [
+      "Title",
+      "IEEE IoT 2023 Best Poster Runner-up"
+    ],
+    [
+      "Skills",
+      "Swift / Kotlin / Flutter / AWS"
+    ],
+    [
+      "Hobbies",
+      "Hiking, coffee, games"
+    ]
+  ],
+  "windows": {
+    "status": "Status",
+    "menu": "Menu",
+    "links": "Links"
+  },
+  "message": "Takumi Karasawa appeared!",
+  "title": "Mobile App Engineer"
 }

@@ -1,18 +1,20 @@
 ---
+import "@fontsource/dotgothic16";
 import "../styles/global.css";
 
 const { t } = Astro.props;
-const description = `${t.role} ${t.name} — ${t.tagline}`;
+const description = `${t.title} ${t.name} — ${t.tagline}`;
+const menu = Object.entries(t.sections);
 ---
 <!doctype html>
 <html lang={t.lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{t.name} | {t.role}</title>
+    <title>{t.name} | {t.title}</title>
     <meta name="description" content={description} />
-    <meta name="color-scheme" content="light dark" />
-    <meta property="og:title" content={`${t.name} | ${t.role}`} />
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:title" content={`${t.name} | ${t.title}`} />
     <meta property="og:description" content={t.tagline} />
     <meta property="og:type" content="website" />
     <link rel="icon" href="/images/favicon.png" type="image/png" />
@@ -20,144 +22,154 @@ const description = `${t.role} ${t.name} — ${t.tagline}`;
     <link rel="alternate" hreflang="en" href="https://karasawatakumi0621.github.io/en/" />
   </head>
   <body>
-    <div class="topbar wrap">
-      <a class="lang" href={t.switchHref} hreflang={t.lang === "ja" ? "en" : "ja"}>{t.switchLabel}</a>
+    <div class="screen">
+      <p class="lang"><a href={t.switchHref} hreflang={t.lang === "ja" ? "en" : "ja"}>{t.switchLabel}</a></p>
+
+      <header class="party">
+        <section class="win status" aria-labelledby="w-status">
+          <h1 class="win-title" id="w-status">{t.windows.status}</h1>
+          <div class="status-inner">
+            <img class="portrait" src="/images/avatar-pixel.png" alt="" width="96" height="96" />
+            <dl class="stats">
+              {t.status.map(([k, v]) => (
+                <div><dt>{k}</dt><dd>{v}</dd></div>
+              ))}
+            </dl>
+          </div>
+        </section>
+
+        <nav class="win menu" aria-labelledby="w-menu">
+          <h2 class="win-title" id="w-menu">{t.windows.menu}</h2>
+          <ul>
+            {menu.map(([id, label]) => <li><a href={`#${id}`}>{label}</a></li>)}
+          </ul>
+          <p class="menu-sub">{t.windows.links}</p>
+          <ul>
+            {t.links.map((link) => <li><a href={link.url} rel="me noopener">{link.label}</a></li>)}
+          </ul>
+        </nav>
+
+        <div class="win message">
+          <p class="appear">{t.message}</p>
+          <p class="tagline" data-type>{t.tagline}</p>
+          <p class="lead">{t.lead}</p>
+        </div>
+      </header>
+
+      <main>
+        <section class="win" id="works" aria-labelledby="h-works">
+          <h2 class="win-title" id="h-works">{t.sections.works}</h2>
+          <div class="works">
+            {t.works.map((w) => (
+              <article class="work">
+                {w.image && <img class="work-img" src={w.image} alt={w.imageAlt} loading="lazy" />}
+                <div>
+                  <h3>{w.url ? <a href={w.url} rel="noopener">{w.title}</a> : w.title}</h3>
+                  <p class="kind">{w.kind}</p>
+                  <p>{w.body}</p>
+                  <p class="uses">{w.tags.join(" / ")}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section class="win" id="experience" aria-labelledby="h-experience">
+          <h2 class="win-title" id="h-experience">{t.sections.experience}</h2>
+          <ol class="log">
+            {t.experience.map((item) => (
+              <li>
+                <p class="when">{item.when}</p>
+                <div>
+                  <h3>{item.title}</h3>
+                  {item.org && <p class="org">{item.org}</p>}
+                  <p>{item.body}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section class="win" id="education" aria-labelledby="h-education">
+          <h2 class="win-title" id="h-education">{t.sections.education}</h2>
+          <ol class="log">
+            {t.education.map((item) => (
+              <li>
+                <p class="when">{item.when}</p>
+                <div>
+                  <h3>{item.title}</h3>
+                  {item.org && <p class="org">{item.org}</p>}
+                  <p>{item.body}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section class="win" id="awards" aria-labelledby="h-awards">
+          <h2 class="win-title" id="h-awards">{t.sections.awards}</h2>
+          <ol class="log">
+            {t.awards.map((a) => (
+              <li>
+                <p class="when">{a.when}</p>
+                <div>
+                  <h3>{a.title}</h3>
+                  <p>{a.body}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section class="win" id="publications" aria-labelledby="h-publications">
+          <h2 class="win-title" id="h-publications">{t.sections.publications}</h2>
+          <ol class="log">
+            {t.publications.map((p) => (
+              <li>
+                <p class="when">{p.when}</p>
+                <div>
+                  <h3>{p.url ? <a href={p.url} rel="noopener">{p.title}</a> : p.title}</h3>
+                  <p class="sub">{p.authors}</p>
+                  <p class="sub">{p.venue}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section class="win" id="skills" aria-labelledby="h-skills">
+          <h2 class="win-title" id="h-skills">{t.sections.skills}</h2>
+          <dl class="skills">
+            {t.skills.map((group) => (
+              <div><dt>{group.group}</dt><dd>{group.items.join(" / ")}</dd></div>
+            ))}
+          </dl>
+        </section>
+      </main>
+
+      <footer>
+        <p>&copy; Takumi Karasawa</p>
+        <p>{t.updated}</p>
+      </footer>
     </div>
 
-    <header class="hero">
-      <div class="wrap">
-        <img class="avatar" src="/images/avatar.jpg" alt="" width="72" height="72" />
-        <p class="eyebrow">{t.role}</p>
-        <h1>{t.name}<span class="en">{t.nameSub}</span></h1>
-        <p class="tagline">{t.tagline}</p>
-        <p class="lead">{t.lead}</p>
-        <nav class="links" aria-label="Links">
-          {t.links.map((link) => <a href={link.url} rel="me noopener">{link.label}</a>)}
-        </nav>
-      </div>
-    </header>
-
-    <main class="wrap">
-      <section aria-labelledby="highlights">
-        <h2 id="highlights" class="visually-hidden">{t.sections.highlights}</h2>
-        <ul class="highlights">
-          {t.highlights.map((h) => (
-            <li>
-              <span class="value">{h.value}</span>
-              <span class="label">{h.label}</span>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section aria-labelledby="works">
-        <h2 id="works">{t.sections.works}</h2>
-        <div class="works">
-          {t.works.map((w) => (
-            <article class="work">
-              {w.image && (
-                <div class="work-image">
-                  <img src={w.image} alt={w.imageAlt} loading="lazy" />
-                </div>
-              )}
-              <div class="work-body">
-                <p class="kind">{w.kind}</p>
-                <h3>{w.url ? <a href={w.url} rel="noopener">{w.title}</a> : w.title}</h3>
-                <p>{w.body}</p>
-                <ul class="tags">
-                  {w.tags.map((tag) => <li>{tag}</li>)}
-                </ul>
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section aria-labelledby="experience">
-        <h2 id="experience">{t.sections.experience}</h2>
-        <ol class="timeline">
-          {t.experience.map((item) => (
-            <li>
-              <p class="when">{item.when}</p>
-              <div>
-                <h3>{item.title}</h3>
-                {item.org && <p class="org">{item.org}</p>}
-                <p>{item.body}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
-      </section>
-
-      <section aria-labelledby="education">
-        <h2 id="education">{t.sections.education}</h2>
-        <ol class="timeline">
-          {t.education.map((item) => (
-            <li>
-              <p class="when">{item.when}</p>
-              <div>
-                <h3>{item.title}</h3>
-                {item.org && <p class="org">{item.org}</p>}
-                <p>{item.body}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
-      </section>
-
-      <section aria-labelledby="awards">
-        <h2 id="awards">{t.sections.awards}</h2>
-        <ul class="list">
-          {t.awards.map((a) => (
-            <li>
-              <p class="when">{a.when}</p>
-              <div>
-                <h3>{a.title}</h3>
-                <p>{a.body}</p>
-              </div>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section aria-labelledby="publications">
-        <h2 id="publications">{t.sections.publications}</h2>
-        <ul class="list">
-          {t.publications.map((p) => (
-            <li>
-              <p class="when">{p.when}</p>
-              <div>
-                <h3>{p.url ? <a href={p.url} rel="noopener">{p.title}</a> : p.title}</h3>
-                <p>{p.authors}</p>
-                <p class="venue">{p.venue}</p>
-              </div>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section aria-labelledby="skills">
-        <h2 id="skills">{t.sections.skills}</h2>
-        <div class="skills">
-          {t.skills.map((group) => (
-            <div>
-              <h3>{group.group}</h3>
-              <ul class="tags">
-                {group.items.map((skill) => <li>{skill}</li>)}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section aria-labelledby="hobbies">
-        <h2 id="hobbies">{t.sections.hobbies}</h2>
-        <p class="hobbies">{t.hobbies}</p>
-      </section>
-    </main>
-
-    <footer class="wrap">
-      <p>&copy; Takumi Karasawa · {t.updated}</p>
-    </footer>
+    <script>
+      const el = document.querySelector("[data-type]");
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (el && !reduce) {
+        const text = el.textContent ?? "";
+        el.setAttribute("aria-label", text);
+        el.textContent = "";
+        el.classList.add("typing");
+        let i = 0;
+        const tick = () => {
+          i += 1;
+          el.textContent = text.slice(0, i);
+          if (i < text.length) setTimeout(tick, 55);
+          else el.classList.remove("typing");
+        };
+        setTimeout(tick, 500);
+      }
+    </script>
   </body>
 </html>

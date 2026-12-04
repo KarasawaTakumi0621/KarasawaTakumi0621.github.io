@@ -4,7 +4,6 @@
   "switchHref": "/en/",
   "name": "柄澤 匠",
   "nameSub": "Takumi Karasawa",
-  "role": "Mobile App Engineer",
   "tagline": "センサとAIで人を理解し、数百万人に届くアプリをつくる。",
   "lead": "大手インターネット企業でモバイルアプリの開発・運用に携わるエンジニアです。大学・大学院ではモバイルセンシングと感情推定を研究し、学生時代からiOS・Android・Webの開発やマネジメントを経験してきました。",
   "links": [
@@ -18,29 +17,13 @@
     }
   ],
   "sections": {
-    "highlights": "ハイライト",
     "works": "つくったもの",
     "experience": "職歴",
     "education": "学歴",
     "awards": "受賞",
     "publications": "研究発表",
-    "skills": "スキル",
-    "hobbies": "趣味"
+    "skills": "スキル"
   },
-  "highlights": [
-    {
-      "value": "数百万",
-      "label": "ユーザー規模のモバイルアプリを開発・運用"
-    },
-    {
-      "value": "Runner-up",
-      "label": "IEEE IoT 2023 Best Poster Award"
-    },
-    {
-      "value": "3本",
-      "label": "学生時代にリリースしたiOSアプリ"
-    }
-  ],
   "works": [
     {
       "title": "EmoGO",
@@ -199,6 +182,38 @@
       ]
     }
   ],
-  "hobbies": "登山、コーヒー、ゲーム（スマブラ、FPS）",
-  "updated": "最終更新 2026年12月"
+  "updated": "最終更新 2026年12月",
+  "status": [
+    [
+      "なまえ",
+      "柄澤 匠"
+    ],
+    [
+      "しょくぎょう",
+      "モバイルアプリエンジニア"
+    ],
+    [
+      "けんきゅう",
+      "感情推定・モバイルセンシング"
+    ],
+    [
+      "しょうごう",
+      "IEEE IoT 2023 Best Poster Runner-up"
+    ],
+    [
+      "とくぎ",
+      "Swift / Kotlin / Flutter / AWS"
+    ],
+    [
+      "しゅみ",
+      "登山、コーヒー、ゲーム"
+    ]
+  ],
+  "windows": {
+    "status": "ステータス",
+    "menu": "コマンド",
+    "links": "リンク"
+  },
+  "message": "柄澤 匠 が あらわれた！",
+  "title": "Mobile App Engineer"
 }
