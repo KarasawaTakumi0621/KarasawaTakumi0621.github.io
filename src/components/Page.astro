@@ -25,6 +25,13 @@ const menu = Object.entries(t.sections);
     <div class="screen">
       <p class="lang"><a href={t.switchHref} hreflang={t.lang === "ja" ? "en" : "ja"}>{t.switchLabel}</a></p>
 
+      <div class="field" role="img" aria-label={t.fieldLabel}>
+        <img class="field-map" src="/images/pixel/field.png" alt="" width="320" height="96" />
+        <button class="fox" type="button" aria-label={t.foxLabel} data-replay>
+          <img src="/images/pixel/fox.png" alt="" width="16" height="16" />
+        </button>
+      </div>
+
       <header class="party">
         <section class="win status" aria-labelledby="w-status">
           <h1 class="win-title" id="w-status">{t.windows.status}</h1>
@@ -64,7 +71,10 @@ const menu = Object.entries(t.sections);
               <article class="work">
                 {w.image && <img class="work-img" src={w.image} alt={w.imageAlt} loading="lazy" />}
                 <div>
-                  <h3>{w.url ? <a href={w.url} rel="noopener">{w.title}</a> : w.title}</h3>
+                  <h3 class="item">
+                    <img src={w.icon} alt="" width="16" height="16" />
+                    {w.url ? <a href={w.url} rel="noopener">{w.title}</a> : w.title}
+                  </h3>
                   <p class="kind">{w.kind}</p>
                   <p>{w.body}</p>
                   <p class="uses">{w.tags.join(" / ")}</p>
@@ -141,7 +151,14 @@ const menu = Object.entries(t.sections);
           <h2 class="win-title" id="h-skills">{t.sections.skills}</h2>
           <dl class="skills">
             {t.skills.map((group) => (
-              <div><dt>{group.group}</dt><dd>{group.items.join(" / ")}</dd></div>
+              <div>
+                <dt>
+                  <span class="gauge" aria-hidden="true">{"■".repeat(group.level)}<span class="empty">{"■".repeat(3 - group.level)}</span></span>
+                  {group.group}
+                  <span class="note">{group.note}</span>
+                </dt>
+                <dd>{group.items.join(" / ")}</dd>
+              </div>
             ))}
           </dl>
         </section>
@@ -156,8 +173,15 @@ const menu = Object.entries(t.sections);
     <script>
       const el = document.querySelector("[data-type]");
       const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      if (el && !reduce) {
-        const text = el.textContent ?? "";
+      const text = el?.textContent ?? "";
+      let timer;
+      const type = (delay) => {
+        if (!el) return;
+        clearTimeout(timer);
+        if (reduce) {
+          el.textContent = text;
+          return;
+        }
         el.setAttribute("aria-label", text);
         el.textContent = "";
         el.classList.add("typing");
@@ -165,11 +189,16 @@ const menu = Object.entries(t.sections);
         const tick = () => {
           i += 1;
           el.textContent = text.slice(0, i);
-          if (i < text.length) setTimeout(tick, 55);
+          if (i < text.length) timer = setTimeout(tick, 55);
           else el.classList.remove("typing");
         };
-        setTimeout(tick, 500);
-      }
+        timer = setTimeout(tick, delay);
+      };
+      type(500);
+      document.querySelector("[data-replay]")?.addEventListener("click", () => {
+        el?.closest(".message")?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
+        type(200);
+      });
     </script>
   </body>
 </html>

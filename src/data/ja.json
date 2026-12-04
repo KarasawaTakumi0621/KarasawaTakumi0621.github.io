@@ -36,7 +36,8 @@
         "Eye Tracking",
         "Emotion Estimation",
         "Python"
-      ]
+      ],
+      "icon": "/images/pixel/item-eye.png"
     },
     {
       "title": "Placy",
@@ -49,7 +50,8 @@
         "RxSwift",
         "Realm",
         "Clean Architecture"
-      ]
+      ],
+      "icon": "/images/pixel/item-map.png"
     },
     {
       "title": "AWARE Framework 用 Android プラグイン",
@@ -60,7 +62,8 @@
         "Kotlin",
         "Android",
         "Mobile Sensing"
-      ]
+      ],
+      "icon": "/images/pixel/item-phone.png"
     }
   ],
   "experience": [
@@ -144,41 +147,36 @@
   ],
   "skills": [
     {
-      "group": "モバイル",
+      "group": "ひっさつわざ",
+      "level": 3,
+      "note": "使い込んでいて、ひとりで進められる",
       "items": [
         "Swift",
-        "Kotlin",
-        "Flutter",
-        "iOS",
-        "Android"
-      ]
-    },
-    {
-      "group": "Web",
-      "items": [
-        "React",
-        "Angular",
-        "Ionic",
-        "Hugo",
-        "HTML / CSS / JS"
-      ]
-    },
-    {
-      "group": "インフラ・バックエンド",
-      "items": [
-        "AWS",
-        "Terraform",
-        "Go",
+        "Git",
         "Python"
       ]
     },
     {
-      "group": "研究",
+      "group": "とくいわざ",
+      "level": 2,
+      "note": "実務で使ってきた",
       "items": [
-        "感情推定",
-        "モバイルセンシング",
-        "機械学習",
-        "アイトラッキング"
+        "Kotlin",
+        "Flutter",
+        "AWS",
+        "Terraform",
+        "Hugo",
+        "HTML / CSS / JS",
+        "Ionic / Angular"
+      ]
+    },
+    {
+      "group": "しゅぎょうちゅう",
+      "level": 1,
+      "note": "これから伸ばしたい",
+      "items": [
+        "Go",
+        "React"
       ]
     }
   ],
@@ -215,5 +213,7 @@
     "links": "リンク"
   },
   "message": "柄澤 匠 が あらわれた！",
-  "title": "Mobile App Engineer"
+  "title": "Mobile App Engineer",
+  "fieldLabel": "フィールド。狐を押すとメッセージをもう一度表示します",
+  "foxLabel": "メッセージをもう一度表示"
 }

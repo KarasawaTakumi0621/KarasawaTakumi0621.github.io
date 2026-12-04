@@ -36,7 +36,8 @@
         "Eye Tracking",
         "Emotion Estimation",
         "Python"
-      ]
+      ],
+      "icon": "/images/pixel/item-eye.png"
     },
     {
       "title": "Placy",
@@ -49,7 +50,8 @@
         "RxSwift",
         "Realm",
         "Clean Architecture"
-      ]
+      ],
+      "icon": "/images/pixel/item-map.png"
     },
     {
       "title": "Android plugin for AWARE Framework",
@@ -60,7 +62,8 @@
         "Kotlin",
         "Android",
         "Mobile Sensing"
-      ]
+      ],
+      "icon": "/images/pixel/item-phone.png"
     }
   ],
   "experience": [
@@ -144,41 +147,36 @@
   ],
   "skills": [
     {
-      "group": "Mobile",
+      "group": "Signature moves",
+      "level": 3,
+      "note": "Used extensively; can lead work on my own",
       "items": [
         "Swift",
-        "Kotlin",
-        "Flutter",
-        "iOS",
-        "Android"
-      ]
-    },
-    {
-      "group": "Web",
-      "items": [
-        "React",
-        "Angular",
-        "Ionic",
-        "Hugo",
-        "HTML / CSS / JS"
-      ]
-    },
-    {
-      "group": "Infra & Backend",
-      "items": [
-        "AWS",
-        "Terraform",
-        "Go",
+        "Git",
         "Python"
       ]
     },
     {
-      "group": "Research",
+      "group": "Skilled",
+      "level": 2,
+      "note": "Used in production work",
       "items": [
-        "Emotion Estimation",
-        "Mobile Sensing",
-        "Machine Learning",
-        "Eye Tracking"
+        "Kotlin",
+        "Flutter",
+        "AWS",
+        "Terraform",
+        "Hugo",
+        "HTML / CSS / JS",
+        "Ionic / Angular"
+      ]
+    },
+    {
+      "group": "In training",
+      "level": 1,
+      "note": "Want to grow next",
+      "items": [
+        "Go",
+        "React"
       ]
     }
   ],
@@ -215,5 +213,7 @@
     "links": "Links"
   },
   "message": "Takumi Karasawa appeared!",
-  "title": "Mobile App Engineer"
+  "title": "Mobile App Engineer",
+  "fieldLabel": "Field. Press the fox to show the message again",
+  "foxLabel": "Show the message again"
 }
